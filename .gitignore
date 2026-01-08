@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# Except the PDF
+!Smart betting Estimating option-implied probabilities.pdf
+
+# And this gitignore
+!.gitignore
+
